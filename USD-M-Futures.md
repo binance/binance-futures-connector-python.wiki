@@ -229,7 +229,7 @@ Parameters
 ***
   
 
-binance.futures.account.change\_margin\_type(_self_, _symbol: str_, _marginType: str_, _\*\*kwargs_)[](#binance.futures.account.change_margin_type "Permalink to this definition")
+### binance.futures.account.change\_margin\_type(_self_, _symbol: str_, _marginType: str_, _\*\*kwargs_)
 
   
 
@@ -253,10 +253,10 @@ Parameters
     
 *   **recvWindow** – optional int; the value cannot be greater than 60000.
     
-
+***
   
 
-binance.futures.account.change\_multi\_asset\_mode(_self_, _multiAssetsMargin: str_, _\*\*kwargs_)[](#binance.futures.account.change_multi_asset_mode "Permalink to this definition")
+### binance.futures.account.change\_multi\_asset\_mode(_self_, _multiAssetsMargin: str_, _\*\*kwargs_)
 
   
 
@@ -278,10 +278,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.futures.account.change\_position\_mode(_self_, _dualSidePosition: str_, _\*\*kwargs_)[](#binance.futures.account.change_position_mode "Permalink to this definition")
+### binance.futures.account.change\_position\_mode(_self_, _dualSidePosition: str_, _\*\*kwargs_)
 
   
 
@@ -303,10 +303,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.futures.account.commission\_rate(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.futures.account.commission_rate "Permalink to this definition")
+### binance.futures.account.commission\_rate(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -329,9 +329,9 @@ Parameters
 *   **recvWindow** – optional int
     
 
-  
+***
 
-binance.futures.account.countdown\_cancel\_order(_self_, _symbol: str_, _countdownTime: int_, _\*\*kwargs_)[](#binance.futures.account.countdown_cancel_order "Permalink to this definition")
+### binance.futures.account.countdown\_cancel\_order(_self_, _symbol: str_, _countdownTime: int_, _\*\*kwargs_)
 
   
 
@@ -356,7 +356,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   The endpoint should be called repeatedly as heartbeats so that the existing countdown time can be canceled and replaced by a new one.
     
@@ -372,9 +372,11 @@ Parameters
 *   The system will check all countdowns approximately every 10 milliseconds, so please note that sufficient redundancy should be considered when using this function.
     
 *   We do not recommend setting the countdown time to be too precise or too small.
+
+***
     
 
-binance.futures.account.force\_orders(_self_, _\*\*kwargs_)[](#binance.futures.account.force_orders "Permalink to this definition")
+### binance.futures.account.force\_orders(_self_, _\*\*kwargs_)
 
   
 
