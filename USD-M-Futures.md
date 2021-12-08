@@ -1,34 +1,10 @@
-  binance.futures package — binance-futures-connector-python documentation          
+# binance.futures package
 
-[binance-futures-connector-python](index.html)
+## binance.futures.account module
 
-  
+***
 
-*   [binance.futures package](#)
-    *   [Submodules](#submodules)
-    *   [binance.futures.account module](#module-binance.futures.account)
-    *   [binance.futures.data\_stream module](#module-binance.futures.data_stream)
-    *   [binance.futures.market module](#module-binance.futures.market)
-    *   [Module contents](#module-binance.futures)
-
-[binance-futures-connector-python](index.html)
-
-*   [](index.html)»
-*   binance.futures package
-*   [View page source](_sources/binance.futures.rst.txt)
-
-* * *
-
-binance.futures package[](#binance-futures-package "Permalink to this headline")
-=================================================================================
-
-Submodules[](#submodules "Permalink to this headline")
--------------------------------------------------------
-
-binance.futures.account module[](#module-binance.futures.account "Permalink to this headline")
------------------------------------------------------------------------------------------------
-
-binance.futures.account.account(_self_, _\*\*kwargs_)[](#binance.futures.account.account "Permalink to this definition")
+### binance.futures.account.account(_self_, _\*\*kwargs_)
 
   
 
@@ -48,9 +24,9 @@ Parameters
 
 **recvWindow** – optional int
 
-  
+***
 
-binance.futures.account.adl\_quantile(_self_, _\*\*kwargs_)[](#binance.futures.account.adl_quantile "Permalink to this definition")
+### binance.futures.account.adl\_quantile(_self_, _\*\*kwargs_)
 
   
 
@@ -73,7 +49,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   Values update every 30s.
     
@@ -88,10 +64,10 @@ Parameters
     
 *   A same value caculated on unrealized pnls on long and short sides’ positions will be shown for “LONG” and “SHORT” when there are positions in both of long and short sides.
     
-
+***
   
 
-binance.futures.account.api\_trading\_status(_self_, _\*\*kwargs_)[](#binance.futures.account.api_trading_status "Permalink to this definition")
+### binance.futures.account.api\_trading\_status(_self_, _\*\*kwargs_)
 
   
 
@@ -113,10 +89,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.futures.account.balance(_self_, _\*\*kwargs_)[](#binance.futures.account.balance "Permalink to this definition")
+### binance.futures.account.balance(_self_, _\*\*kwargs_)
 
   
 
@@ -136,9 +112,9 @@ Parameters
 
 **recvWindow** – optional int
 
-  
+***
 
-binance.futures.account.cancel\_batch\_order(_self_, _symbol: str_, _orderIdList: list_, _origClientOrderIdList: list_, _\*\*kwargs_)[](#binance.futures.account.cancel_batch_order "Permalink to this definition")
+### binance.futures.account.cancel\_batch\_order(_self_, _symbol: str_, _orderIdList: list_, _origClientOrderIdList: list_, _\*\*kwargs_)
 
   
 
@@ -165,14 +141,14 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   Either orderIdList or origClientOrderIdList must be sent.
     
 
-  
+*** 
 
-binance.futures.account.cancel\_open\_orders(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.futures.account.cancel_open_orders "Permalink to this definition")
+### binance.futures.account.cancel\_open\_orders(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -192,10 +168,10 @@ Parameters
     
 *   **recvWindow** – optional int; the value cannot be greater than 60000.
     
-
+***
   
 
-binance.futures.account.cancel\_order(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)[](#binance.futures.account.cancel_order "Permalink to this definition")
+### binance.futures.account.cancel\_order(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)
 
   
 
@@ -223,10 +199,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.futures.account.change\_leverage(_self_, _symbol: str_, _leverage: int_, _\*\*kwargs_)[](#binance.futures.account.change_leverage "Permalink to this definition")
+### binance.futures.account.change\_leverage(_self_, _symbol: str_, _leverage: int_, _\*\*kwargs_)
 
   
 
@@ -250,7 +226,7 @@ Parameters
     
 *   **recvWindow** – optional int; the value cannot be greater than 60000.
     
-
+***
   
 
 binance.futures.account.change\_margin\_type(_self_, _symbol: str_, _marginType: str_, _\*\*kwargs_)[](#binance.futures.account.change_margin_type "Permalink to this definition")
