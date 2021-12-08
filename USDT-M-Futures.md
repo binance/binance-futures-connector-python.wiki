@@ -407,16 +407,16 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   If “autoCloseType” is not sent, orders with both of the types will be returned
     
 *   If “startTime” is not sent, data within 7 days before “endTime” can be queried
     
-
+***
   
 
-binance.futures.account.get\_account\_trades(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.futures.account.get_account_trades "Permalink to this definition")
+### binance.futures.account.get\_account\_trades(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -447,7 +447,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   If startTime and endTime are both not sent, then the last 7 days’ data will be returned.
     
@@ -455,10 +455,10 @@ Parameters
     
 *   The parameter fromId cannot be sent with startTime or endTime.
     
-
+***
   
 
-binance.futures.account.get\_all\_orders(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.futures.account.get_all_orders "Permalink to this definition")
+### binance.futures.account.get\_all\_orders(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -488,10 +488,10 @@ Parameters
     
 *   **recvWindow** – optional int; the value cannot be greater than 60000.
     
-
+***
   
 
-binance.futures.account.get\_income\_history(_self_, _\*\*kwargs_)[](#binance.futures.account.get_income_history "Permalink to this definition")
+### binance.futures.account.get\_income\_history(_self_, _\*\*kwargs_)
 
   
 
@@ -522,7 +522,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   If neither startTime nor endTime is sent, the recent 7-day data will be returned.
     
@@ -530,8 +530,9 @@ Parameters
     
 *   “trandId” is unique in the same incomeType for a user
     
+***
 
-binance.futures.account.get\_multi\_asset\_mode(_self_, _\*\*kwargs_)[](#binance.futures.account.get_multi_asset_mode "Permalink to this definition")
+### binance.futures.account.get\_multi\_asset\_mode(_self_, _\*\*kwargs_)
 
   
 
@@ -549,11 +550,11 @@ API doc
 
 Parameters
 
-**recvWindow** – optional int
+* **recvWindow** – optional int
 
-  
+***
 
-binance.futures.account.get\_open\_orders(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)[](#binance.futures.account.get_open_orders "Permalink to this definition")
+### binance.futures.account.get\_open\_orders(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)
 
   
 
@@ -580,14 +581,15 @@ Parameters
 *   **recvWindow** – optional int; the value cannot be greater than 60000.
     
 
-**Notes**
+Notes
 
 *   Either orderId or origClientOrderId must be sent
     
 *   If the queried order has been filled or cancelled, the error message “Order does not exist” will be returned.
-    
+  
+***  
 
-binance.futures.account.get\_orders(_self_, _\*\*kwargs_)[](#binance.futures.account.get_orders "Permalink to this definition")
+### binance.futures.account.get\_orders(_self_, _\*\*kwargs_)
 
   
 
@@ -611,10 +613,10 @@ Parameters
     
 *   **recvWindow** – optional int; the value cannot be greater than 60000.
     
-
+***
   
 
-binance.futures.account.get\_position\_margin\_history(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.futures.account.get_position_margin_history "Permalink to this definition")
+### binance.futures.account.get\_position\_margin\_history(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -644,10 +646,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.futures.account.get\_position\_mode(_self_, _\*\*kwargs_)[](#binance.futures.account.get_position_mode "Permalink to this definition")
+### binance.futures.account.get\_position\_mode(_self_, _\*\*kwargs_)
 
   
 
@@ -665,11 +667,11 @@ API doc
 
 Parameters
 
-**recvWindow** – optional int
+* **recvWindow** – optional int
 
-  
+***
 
-binance.futures.account.get\_position\_risk(_self_, _\*\*kwargs_)[](#binance.futures.account.get_position_risk "Permalink to this definition")
+### binance.futures.account.get\_position\_risk(_self_, _\*\*kwargs_)
 
   
 
@@ -691,10 +693,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.futures.account.leverage\_brackets(_self_, _\*\*kwargs_)[](#binance.futures.account.leverage_brackets "Permalink to this definition")
+### binance.futures.account.leverage\_brackets(_self_, _\*\*kwargs_)
 
   
 
@@ -716,10 +718,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.futures.account.modify\_isolated\_position\_margin(_self_, _symbol: str_, _amount: float_, _type: int_, _\*\*kwargs_)[](#binance.futures.account.modify_isolated_position_margin "Permalink to this definition")
+### binance.futures.account.modify\_isolated\_position\_margin(_self_, _symbol: str_, _amount: float_, _type: int_, _\*\*kwargs_)
 
   
 
@@ -746,9 +748,9 @@ Parameters
 *   **recvWindow** – optional int; the value cannot be greater than 60000.
     
 
-  
+***
 
-binance.futures.account.new\_batch\_order(_self_, _batchOrders: list_)[](#binance.futures.account.new_batch_order "Permalink to this definition")
+### binance.futures.account.new\_batch\_order(_self_, _batchOrders: list_)
 
   
 
@@ -803,7 +805,7 @@ Parameters
 
   
 
-**Notes**
+Notes
 
 *   Batch orders are processed concurrently, and the order of matching is not guaranteed.
     
@@ -831,9 +833,9 @@ Parameters
     }
     
 
-  
+***
 
-binance.futures.account.new\_order(_self_, _symbol: str_, _side: str_, _type: str_, _\*\*kwargs_)[](#binance.futures.account.new_order "Permalink to this definition")
+### binance.futures.account.new\_order(_self_, _symbol: str_, _side: str_, _type: str_, _\*\*kwargs_)
 
   
 
@@ -885,10 +887,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.futures.account.new\_order\_test(_self_, _symbol: str_, _side: str_, _type: str_, _\*\*kwargs_)[](#binance.futures.account.new_order_test "Permalink to this definition")
+### binance.futures.account.new\_order\_test(_self_, _symbol: str_, _side: str_, _type: str_, _\*\*kwargs_)
 
   
 
@@ -941,9 +943,9 @@ Parameters
 *   **recvWindow** – optional int
     
 
-  
+***
 
-binance.futures.account.query\_order(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)[](#binance.futures.account.query_order "Permalink to this definition")
+### binance.futures.account.query\_order(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)
 
   
 
@@ -972,10 +974,10 @@ Parameters
 
   
 
-binance.futures.data\_stream module[](#module-binance.futures.data_stream "Permalink to this headline")
---------------------------------------------------------------------------------------------------------
+## binance.futures.data\_stream module
+***
 
-binance.futures.data\_stream.close\_listen\_key(_self_, _listenKey: str_)[](#binance.futures.data_stream.close_listen_key "Permalink to this definition")
+### binance.futures.data\_stream.close\_listen\_key(_self_, _listenKey: str_)
 
   
 
@@ -991,11 +993,11 @@ API doc
 
 Parameters
 
-**listenKey** – string
+* **listenKey** – string
 
-  
+***
 
-binance.futures.data\_stream.new\_listen\_key(_self_)[](#binance.futures.data_stream.new_listen_key "Permalink to this definition")
+### binance.futures.data\_stream.new\_listen\_key(_self_)
 
   
 
@@ -1009,9 +1011,9 @@ API doc
 
 [https://binance-docs.github.io/apidocs/futures/en/#start-user-data-stream-user\_stream](https://binance-docs.github.io/apidocs/futures/en/#start-user-data-stream-user_stream)
 
-  
+***
 
-binance.futures.data\_stream.renew\_listen\_key(_self_, _listenKey: str_)[](#binance.futures.data_stream.renew_listen_key "Permalink to this definition")
+### binance.futures.data\_stream.renew\_listen\_key(_self_, _listenKey: str_)
 
   
 
@@ -1027,14 +1029,15 @@ API doc
 
 Parameters
 
-**listenKey** – string
+* **listenKey** – string
 
+***
   
 
-binance.futures.market module[](#module-binance.futures.market "Permalink to this headline")
----------------------------------------------------------------------------------------------
+## binance.futures.market module
+***
 
-binance.futures.market.agg\_trades(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.futures.market.agg_trades "Permalink to this definition")
+### binance.futures.market.agg\_trades(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -1062,10 +1065,10 @@ Parameters
     
 *   **endTime** – optional int; timestamp in ms to get aggregate trades from INCLUSIVE.
     
-
+***
   
 
-binance.futures.market.asset\_Index(_self_, _symbol: Optional\[str\] \= None_)[](#binance.futures.market.asset_Index "Permalink to this definition")
+### binance.futures.market.asset\_Index(_self_, _symbol: Optional\[str\] \= None_)
 
   
 
@@ -1081,11 +1084,11 @@ API doc
 
 Parameters
 
-**symbol** – optional string; Asset pair in multi asset mode (ex: BTCUSD).
+* **symbol** – optional string; Asset pair in multi asset mode (ex: BTCUSD).
 
-  
+***
 
-binance.futures.market.blvt\_kline(_self_, _symbol: str_, _interval: str_, _\*\*kwargs_)[](#binance.futures.market.blvt_kline "Permalink to this definition")
+### binance.futures.market.blvt\_kline(_self_, _symbol: str_, _interval: str_, _\*\*kwargs_)
 
   
 
@@ -1112,11 +1115,11 @@ Parameters
 *   **endTime** – optional int
     
 
-**Notes**
+Notes
 
 *   If startTime and endTime are not sent, the most recent data is returned.
     
-
+***
   
 
 binance.futures.market.book\_ticker(_self_, _symbol: Optional\[str\] \= None_)[](#binance.futures.market.book_ticker "Permalink to this definition")
