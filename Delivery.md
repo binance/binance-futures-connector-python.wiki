@@ -1,36 +1,13 @@
-  binance.delivery package — binance-futures-connector-python documentation          
 
-[binance-futures-connector-python](index.html)
 
-  
+# binance.delivery package
 
-*   [binance.delivery package](#)
-    *   [Submodules](#submodules)
-    *   [binance.delivery.account module](#module-binance.delivery.account)
-    *   [binance.delivery.data\_stream module](#module-binance.delivery.data_stream)
-    *   [binance.delivery.market module](#module-binance.delivery.market)
-    *   [Module contents](#module-binance.delivery)
+## binance.delivery.account module
 
-[binance-futures-connector-python](index.html)
+***
 
-*   [](index.html)»
-*   binance.delivery package
-*   [View page source](_sources/binance.delivery.rst.txt)
 
-* * *
-
-binance.delivery package[](#binance-delivery-package "Permalink to this headline")
-===================================================================================
-
-Submodules[](#submodules "Permalink to this headline")
--------------------------------------------------------
-
-binance.delivery.account module[](#module-binance.delivery.account "Permalink to this headline")
--------------------------------------------------------------------------------------------------
-
-binance.delivery.account.account(_self_, _\*\*kwargs_)[](#binance.delivery.account.account "Permalink to this definition")
-
-  
+### binance.delivery.account.account(_self_, _\*\*kwargs_)
 
 **Account Information (USER\_DATA)**
 
@@ -46,20 +23,17 @@ API doc
 
 Parameters
 
-**recvWindow** – optional int
+* **recvWindow** – optional int
 
-**Notes**
+Notes
 
-*   For One-way Mode user, the “positions” will only show the “BOTH” positions
-    
+*   For One-way Mode user, the “positions” will only show the “BOTH” positions 
 *   For Hedge Mode user, the “positions” will show “BOTH”, “LONG”, and “SHORT” positions.
     
-
+***
   
 
-binance.delivery.account.adl\_quantile(_self_, _\*\*kwargs_)[](#binance.delivery.account.adl_quantile "Permalink to this definition")
-
-  
+### binance.delivery.account.adl\_quantile(_self_, _\*\*kwargs_)
 
 **Position ADL Quantile Estimation (USER\_DATA)**
 
@@ -80,7 +54,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   Values update every 30s.
     
@@ -94,10 +68,10 @@ Parameters
     
 *   A same value caculated on unrealized pnls on long and short sides’ positions will be shown for “LONG” and “SHORT” when there are positions in both of long and short sides.
     
-
+***
   
 
-binance.delivery.account.balance(_self_, _\*\*kwargs_)[](#binance.delivery.account.balance "Permalink to this definition")
+### binance.delivery.account.balance(_self_, _\*\*kwargs_)
 
   
 
@@ -117,9 +91,9 @@ Parameters
 
 **recvWindow** – optional int
 
-  
+***
 
-binance.delivery.account.cancel\_batch\_order(_self_, _symbol: str_, _orderIdList: list_, _origClientOrderIdList: list_, _\*\*kwargs_)[](#binance.delivery.account.cancel_batch_order "Permalink to this definition")
+### binance.delivery.account.cancel\_batch\_order(_self_, _symbol: str_, _orderIdList: list_, _origClientOrderIdList: list_, _\*\*kwargs_)
 
   
 
@@ -146,14 +120,14 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   Either orderIdList or origClientOrderIdList must be sent.
     
-
+***
   
 
-binance.delivery.account.cancel\_open\_orders(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.delivery.account.cancel_open_orders "Permalink to this definition")
+### binance.delivery.account.cancel\_open\_orders(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -173,10 +147,10 @@ Parameters
     
 *   **recvWindow** – optional int, the value cannot be greater than 60000
     
-
+***
   
 
-binance.delivery.account.cancel\_order(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)[](#binance.delivery.account.cancel_order "Permalink to this definition")
+### binance.delivery.account.cancel\_order(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)
 
   
 
@@ -204,10 +178,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.account.change\_leverage(_self_, _symbol: str_, _leverage: int_, _\*\*kwargs_)[](#binance.delivery.account.change_leverage "Permalink to this definition")
+### binance.delivery.account.change\_leverage(_self_, _symbol: str_, _leverage: int_, _\*\*kwargs_)
 
   
 
@@ -233,10 +207,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.account.change\_margin\_type(_self_, _symbol: str_, _marginType: str_, _\*\*kwargs_)[](#binance.delivery.account.change_margin_type "Permalink to this definition")
+### binance.delivery.account.change\_margin\_type(_self_, _symbol: str_, _marginType: str_, _\*\*kwargs_)
 
   
 
@@ -262,10 +236,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.account.change\_position\_mode(_self_, _dualSidePosition: str_, _\*\*kwargs_)[](#binance.delivery.account.change_position_mode "Permalink to this definition")
+### binance.delivery.account.change\_position\_mode(_self_, _dualSidePosition: str_, _\*\*kwargs_))
 
   
 
@@ -287,10 +261,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.account.commission\_rate(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.delivery.account.commission_rate "Permalink to this definition")
+### binance.delivery.account.commission\_rate(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -312,10 +286,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.account.countdown\_cancel\_order(_self_, _symbol: str_, _countdownTime: int_, _\*\*kwargs_)[](#binance.delivery.account.countdown_cancel_order "Permalink to this definition")
+### binance.delivery.account.countdown\_cancel\_order(_self_, _symbol: str_, _countdownTime: int_, _\*\*kwargs_)
 
   
 
@@ -340,7 +314,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   The endpoint should be called repeatedly as heartbeats so that the existing countdown time can be canceled and replaced by a new one.
     
@@ -357,10 +331,10 @@ Parameters
     
 *   We do not recommend setting the countdown time to be too precise or too small.
     
-
+***
   
 
-binance.delivery.account.force\_orders(_self_, _\*\*kwargs_)[](#binance.delivery.account.force_orders "Permalink to this definition")
+### binance.delivery.account.force\_orders(_self_, _\*\*kwargs_)
 
   
 
@@ -391,16 +365,16 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   If “autoCloseType” is not sent, orders with both of the types will be returned
     
 *   If “startTime” is not sent, data within 200 days before “endTime” can be queried
     
-
+***
   
 
-binance.delivery.account.get\_account\_trades(_self_, _\*\*kwargs_)[](#binance.delivery.account.get_account_trades "Permalink to this definition")
+### binance.delivery.account.get\_account\_trades(_self_, _\*\*kwargs_)
 
   
 
@@ -433,7 +407,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   Either symbol or pair must be sent
     
@@ -446,9 +420,9 @@ Parameters
 *   The parameter fromId cannot be sent with startTime or endTime
     
 
-  
+***  
 
-binance.delivery.account.get\_all\_orders(_self_, _\*\*kwargs_)[](#binance.delivery.account.get_all_orders "Permalink to this definition")
+### binance.delivery.account.get\_all\_orders(_self_, _\*\*kwargs_)
 
   
 
@@ -478,10 +452,10 @@ Parameters
     
 *   **recvWindow** – optional int; the value cannot be greater than 60000
     
-
+***
   
 
-binance.delivery.account.get\_income\_history(_self_, _\*\*kwargs_)[](#binance.delivery.account.get_income_history "Permalink to this definition")
+### binance.delivery.account.get\_income\_history(_self_, _\*\*kwargs_)
 
   
 
@@ -512,16 +486,16 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   If incomeType is not sent, all kinds of flow will be returned
     
 *   “trandId” is unique in the same incomeType for a user
     
-
+***
   
 
-binance.delivery.account.get\_open\_orders(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)[](#binance.delivery.account.get_open_orders "Permalink to this definition")
+### binance.delivery.account.get\_open\_orders(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)
 
   
 
@@ -548,16 +522,16 @@ Parameters
 *   **recvWindow** – optional int, the value cannot be greater than 60000
     
 
-**Notes**
+Notes
 
 *   Either orderId or origClientOrderId must be sent
     
 *   If the queried order has been filled or cancelled, the error message “Order does not exist” will be returned.
     
-
+***
   
 
-binance.delivery.account.get\_orders(_self_, _\*\*kwargs_)[](#binance.delivery.account.get_orders "Permalink to this definition")
+### binance.delivery.account.get\_orders(_self_, _\*\*kwargs_)
 
   
 
@@ -581,7 +555,7 @@ Parameters
     
 *   **recvWindow** – optional int, the value cannot be greater than 60000
     
-
+***
   
 
 binance.delivery.account.get\_position\_margin\_history(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.delivery.account.get_position_margin_history "Permalink to this definition")
