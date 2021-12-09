@@ -6,7 +6,6 @@
 
 ***
 
-
 ### binance.delivery.account.account(_self_, _\*\*kwargs_)
 
 **Account Information (USER\_DATA)**
@@ -89,7 +88,7 @@ API doc
 
 Parameters
 
-**recvWindow** – optional int
+* **recvWindow** – optional int
 
 ***
 
