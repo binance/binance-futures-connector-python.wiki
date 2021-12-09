@@ -587,10 +587,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.account.get\_position\_mode(_self_, _\*\*kwargs_)[](#binance.delivery.account.get_position_mode "Permalink to this definition")
+### binance.delivery.account.get\_position\_mode(_self_, _\*\*kwargs_)
 
   
 
@@ -608,11 +608,11 @@ API doc
 
 Parameters
 
-**recvWindow** – optional int
+* **recvWindow** – optional int
 
-  
+***
 
-binance.delivery.account.get\_position\_risk(_self_, _\*\*kwargs_)[](#binance.delivery.account.get_position_risk "Permalink to this definition")
+### binance.delivery.account.get\_position\_risk(_self_, _\*\*kwargs_)
 
   
 
@@ -634,10 +634,9 @@ Parameters
     
 *   **recvWindow** – optional int
     
+***  
 
-  
-
-binance.delivery.account.leverage\_brackets(_self_, _symbol: Optional\[str\] \= None_, _pair: Optional\[str\] \= None_, _\*\*kwargs_)[](#binance.delivery.account.leverage_brackets "Permalink to this definition")
+### binance.delivery.account.leverage\_brackets(_self_, _symbol: Optional\[str\] \= None_, _pair: Optional\[str\] \= None_, _\*\*kwargs_)
 
   
 
@@ -669,10 +668,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.account.modify\_batch\_order(_self_, _batchOrders: list_)[](#binance.delivery.account.modify_batch_order "Permalink to this definition")
+### binance.delivery.account.modify\_batch\_order(_self_, _batchOrders: list_)
 
   
 
@@ -695,7 +694,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   Paremeter rules are same with New Order
     
@@ -707,10 +706,10 @@ Parameters
     
 *   batchOrders is the list of order parameters in JSON
     
-
+***
   
 
-binance.delivery.account.modify\_isolated\_position\_margin(_self_, _symbol: str_, _amount: float_, _type: int_, _\*\*kwargs_)[](#binance.delivery.account.modify_isolated_position_margin "Permalink to this definition")
+### binance.delivery.account.modify\_isolated\_position\_margin(_self_, _symbol: str_, _amount: float_, _type: int_, _\*\*kwargs_)
 
   
 
@@ -736,10 +735,9 @@ Parameters
     
 *   **recvWindow** – optional int
     
+***
 
-  
-
-binance.delivery.account.modify\_order(_self_, _symbol: str_, _side: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)[](#binance.delivery.account.modify_order "Permalink to this definition")
+### binance.delivery.account.modify\_order(_self_, _symbol: str_, _side: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)
 
   
 
@@ -772,7 +770,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   Either orderId or origClientOrderId must be sent, and the orderId will prevail if both are sent.
     
@@ -784,10 +782,10 @@ Parameters
     
 *   When the new order price in the modification request prevents the GTX order from becoming a pending order (post only), if the user only sends price then the modification will fail, if the user sends both quantity and price then the modification will be successful and the order will be cancelled immediately.
     
-
+***
   
 
-binance.delivery.account.new\_batch\_order(_self_, _batchOrders: list_)[](#binance.delivery.account.new_batch_order "Permalink to this definition")
+### binance.delivery.account.new\_batch\_order(_self_, _batchOrders: list_)
 
   
 
@@ -810,7 +808,7 @@ Parameters
 *   **recvWindow** – optional int
     
 
-**Notes**
+Notes
 
 *   Paremeter rules are same with New Order
     
@@ -822,10 +820,10 @@ Parameters
     
 *   batchOrders is the list of order parameters in JSON
     
-
+***
   
 
-binance.delivery.account.new\_order(_self_, _symbol: str_, _side: str_, _type: str_, _\*\*kwargs_)[](#binance.delivery.account.new_order "Permalink to this definition")
+### binance.delivery.account.new\_order(_self_, _symbol: str_, _side: str_, _type: str_, _\*\*kwargs_)
 
   
 
@@ -877,10 +875,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.account.order\_modify\_history(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)[](#binance.delivery.account.order_modify_history "Permalink to this definition")
+### binance.delivery.account.order\_modify\_history(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)
 
   
 
@@ -912,10 +910,10 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.account.query\_order(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)[](#binance.delivery.account.query_order "Permalink to this definition")
+### binance.delivery.account.query\_order(_self_, _symbol: str_, _orderId: Optional\[int\] \= None_, _origClientOrderId: Optional\[str\] \= None_, _\*\*kwargs_)
 
   
 
@@ -941,13 +939,13 @@ Parameters
     
 *   **recvWindow** – optional int
     
-
+***
   
 
-binance.delivery.data\_stream module[](#module-binance.delivery.data_stream "Permalink to this headline")
-----------------------------------------------------------------------------------------------------------
+## binance.delivery.data\_stream module
+***
 
-binance.delivery.data\_stream.close\_listen\_key(_self_, _listenKey: str_)[](#binance.delivery.data_stream.close_listen_key "Permalink to this definition")
+### binance.delivery.data\_stream.close\_listen\_key(_self_, _listenKey: str_)
 
   
 
@@ -963,11 +961,11 @@ API doc
 
 Parameters
 
-**listenKey** – string
+* **listenKey** – string
 
-  
+***
 
-binance.delivery.data\_stream.new\_listen\_key(_self_)[](#binance.delivery.data_stream.new_listen_key "Permalink to this definition")
+### binance.delivery.data\_stream.new\_listen\_key(_self_)
 
   
 
@@ -981,9 +979,9 @@ API doc
 
 [https://binance-docs.github.io/apidocs/delivery/en/#start-user-data-stream-user\_stream](https://binance-docs.github.io/apidocs/delivery/en/#start-user-data-stream-user_stream)
 
-  
+***
 
-binance.delivery.data\_stream.renew\_listen\_key(_self_, _listenKey: str_)[](#binance.delivery.data_stream.renew_listen_key "Permalink to this definition")
+### binance.delivery.data\_stream.renew\_listen\_key(_self_, _listenKey: str_)
 
 **Ping/Keep-alive a ListenKey (USER\_STREAM)**
 
@@ -997,15 +995,14 @@ API doc
 
 Parameters
 
-**listenKey** – string
+* **listenKey** – string
 
-  
+***
 
-binance.delivery.market module[](#module-binance.delivery.market "Permalink to this headline")
------------------------------------------------------------------------------------------------
+## binance.delivery.market module
+***
 
-binance.delivery.market.agg\_trades(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.delivery.market.agg_trades "Permalink to this definition")
-
+### binance.delivery.market.agg\_trades(_self_, _symbol: str_, _\*\*kwargs_)
   
 
 **Compressed/Aggregate Trades List**
@@ -1032,10 +1029,9 @@ Parameters
     
 *   **endTime** – optional int; Timestamp in ms to get aggregate trades until INCLUSIVE.
     
+***
 
-  
-
-binance.delivery.market.basis(_self_, _pair: str_, _contractType: str_, _period: str_, _\*\*kwargs_)[](#binance.delivery.market.basis "Permalink to this definition")
+### binance.delivery.market.basis(_self_, _pair: str_, _contractType: str_, _period: str_, _\*\*kwargs_)
 
   
 
@@ -1064,16 +1060,16 @@ Parameters
 *   **endTime** – optional int
     
 
-**Notes**
+Notes
 
 *   If startTime and endTime are not sent, the most recent data is returned.
     
 *   Only the data of the latest 30 days is available.
     
-
+***
   
 
-binance.delivery.market.book\_ticker(_self_, _symbol: Optional\[str\] \= None_, _pair: Optional\[str\] \= None_)[](#binance.delivery.market.book_ticker "Permalink to this definition")
+### binance.delivery.market.book\_ticker(_self_, _symbol: Optional\[str\] \= None_, _pair: Optional\[str\] \= None_)
 
   
 
@@ -1091,14 +1087,14 @@ Parameters
 
 **symbol** – optional string; the trading symbol
 
-**Notes**
+Notes
 
 *   If the symbol is not sent, bookTickers for all symbols will be returned in an array.
     
-
+***
   
 
-binance.delivery.market.continuous\_klines(_self_, _pair: str_, _contractType: str_, _interval: str_, _\*\*kwargs_)[](#binance.delivery.market.continuous_klines "Permalink to this definition")
+### binance.delivery.market.continuous\_klines(_self_, _pair: str_, _contractType: str_, _interval: str_, _\*\*kwargs_)
 
   
 
@@ -1128,10 +1124,10 @@ Parameters
     
 *   **endTime** – optional int; Timestamp in ms to get aggregate trades until INCLUSIVE.
     
-
+***
   
 
-binance.delivery.market.depth(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.delivery.market.depth "Permalink to this definition")
+### binance.delivery.market.depth(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -1151,10 +1147,10 @@ Parameters
     
 *   **limit** – optional int; limit the results. Default 500, valid limits: \[5, 10, 20, 50, 100, 500, 1000\].
     
-
+***
   
 
-binance.delivery.market.exchange\_info(_self_)[](#binance.delivery.market.exchange_info "Permalink to this definition")
+### binance.delivery.market.exchange\_info(_self_)
 
   
 
@@ -1170,9 +1166,9 @@ API doc
 
 [https://binance-docs.github.io/apidocs/delivery/en/#exchange-information](https://binance-docs.github.io/apidocs/delivery/en/#exchange-information)
 
-  
+***
 
-binance.delivery.market.funding\_rate(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.delivery.market.funding_rate "Permalink to this definition")
+### binance.delivery.market.funding\_rate(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -1197,14 +1193,14 @@ Parameters
 *   **endTime** – optional int; Timestamp in ms to get aggregate trades until INCLUSIVE.
     
 
-**Notes**
+Notes
 
 *   Empty array will be returned for delivery symbols.
     
-
+***
   
 
-binance.delivery.market.historical\_trades(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.delivery.market.historical_trades "Permalink to this definition")
+### binance.delivery.market.historical\_trades(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -1228,10 +1224,10 @@ Parameters
     
 *   **formId** – optional int; trade ID to fetch from. Default gets most recent trades.
     
-
+***
   
 
-binance.delivery.market.index\_price\_klines(_self_, _pair: str_, _interval: str_, _\*\*kwargs_)[](#binance.delivery.market.index_price_klines "Permalink to this definition")
+### binance.delivery.market.index\_price\_klines(_self_, _pair: str_, _interval: str_, _\*\*kwargs_)
 
   
 
@@ -1259,10 +1255,10 @@ Parameters
     
 *   **endTime** – optional int; Timestamp in ms to get aggregate trades until INCLUSIVE.
     
-
+***
   
 
-binance.delivery.market.klines(_self_, _symbol: str_, _interval: str_, _\*\*kwargs_)[](#binance.delivery.market.klines "Permalink to this definition")
+### binance.delivery.market.klines(_self_, _symbol: str_, _interval: str_, _\*\*kwargs_)
 
   
 
@@ -1290,10 +1286,10 @@ Parameters
     
 *   **endTime** – optional int; Timestamp in ms to get aggregate trades until INCLUSIVE.
     
-
+***
   
 
-binance.delivery.market.long\_short\_account\_ratio(_self_, _pair: str_, _period: str_, _\*\*kwargs_)[](#binance.delivery.market.long_short_account_ratio "Permalink to this definition")
+### binance.delivery.market.long\_short\_account\_ratio(_self_, _pair: str_, _period: str_, _\*\*kwargs_)
 
   
 
@@ -1320,16 +1316,16 @@ Parameters
 *   **endTime** – optional int
     
 
-**Notes**
+Notes
 
 *   If startTime and endTime are not sent, the most recent data is returned.
     
 *   Only the data of the latest 30 days is available.
     
-
+***
   
 
-binance.delivery.market.mark\_price(_self_, _symbol: str_)[](#binance.delivery.market.mark_price "Permalink to this definition")
+### binance.delivery.market.mark\_price(_self_, _symbol: str_)
 
   
 
@@ -1345,11 +1341,11 @@ API doc
 
 Parameters
 
-**symbol** – string; the trading pair
+* **symbol** – string; the trading pair
 
-  
+***
 
-binance.delivery.market.mark\_price\_klines(_self_, _symbol: str_, _interval: str_, _\*\*kwargs_)[](#binance.delivery.market.mark_price_klines "Permalink to this definition")
+### binance.delivery.market.mark\_price\_klines(_self_, _symbol: str_, _interval: str_, _\*\*kwargs_)
 
   
 
@@ -1378,7 +1374,7 @@ Parameters
 *   **endTime** – optional int; Timestamp in ms to get aggregate trades until INCLUSIVE.
     
 
-**Notes**
+Notes
 
 *   The difference between startTime and endTime can only be up to 200 days
     
@@ -1390,10 +1386,10 @@ Parameters
     
 *   If endTime is sent only, the timestamp of 200 days before endTime will be set as startTime
     
-
+***
   
 
-binance.delivery.market.open\_interest(_self_, _symbol: str_)[](#binance.delivery.market.open_interest "Permalink to this definition")
+### binance.delivery.market.open\_interest(_self_, _symbol: str_)
 
   
 
@@ -1409,11 +1405,11 @@ API doc
 
 Parameters
 
-**symbol** – string; the trading symbol
+* **symbol** – string; the trading symbol
 
-  
+***
 
-binance.delivery.market.open\_interest\_hist(_self_, _pair: str_, _contractType: str_, _period: str_, _\*\*kwargs_)[](#binance.delivery.market.open_interest_hist "Permalink to this definition")
+### binance.delivery.market.open\_interest\_hist(_self_, _pair: str_, _contractType: str_, _period: str_, _\*\*kwargs_)
 
   
 
@@ -1442,16 +1438,16 @@ Parameters
 *   **endTime** – optional int
     
 
-**Notes**
+Notes
 
 *   If startTime and endTime are not sent, the most recent data is returned.
     
 *   Only the data of the latest 30 days is available.
     
-
+***
   
 
-binance.delivery.market.ping(_self_)[](#binance.delivery.market.ping "Permalink to this definition")
+### binance.delivery.market.ping(_self_)
 
   
 
@@ -1467,9 +1463,9 @@ API doc
 
 [https://binance-docs.github.io/apidocs/delivery/en/#test-connectivity](https://binance-docs.github.io/apidocs/delivery/en/#test-connectivity)
 
-  
+***
 
-binance.delivery.market.taker\_long\_short\_ratio(_self_, _pair: str_, _contractType: str_, _period: str_, _\*\*kwargs_)[](#binance.delivery.market.taker_long_short_ratio "Permalink to this definition")
+### binance.delivery.market.taker\_long\_short\_ratio(_self_, _pair: str_, _contractType: str_, _period: str_, _\*\*kwargs_)
 
   
 
@@ -1498,16 +1494,16 @@ Parameters
 *   **endTime** – optional int
     
 
-**Notes**
+Notes
 
 *   If startTime and endTime are not sent, the most recent data is returned.
     
 *   Only the data of the latest 30 days is available.
     
-
+***
   
 
-binance.delivery.market.ticker\_24hr\_price\_change(_self_, _symbol: Optional\[str\] \= None_, _pair: Optional\[str\] \= None_)[](#binance.delivery.market.ticker_24hr_price_change "Permalink to this definition")
+### binance.delivery.market.ticker\_24hr\_price\_change(_self_, _symbol: Optional\[str\] \= None_, _pair: Optional\[str\] \= None_)
 
   
 
@@ -1532,7 +1528,7 @@ Parameters
 *   **pair** – optional string; the trading pair
     
 
-**Notes**
+Notes
 
 *   Symbol and pair cannot be sent together
     
@@ -1540,11 +1536,10 @@ Parameters
     
 *   If either a pair or symbol is sent, tickers for all symbols of all pairs will be returned
     
-
+***
   
 
-binance.delivery.market.ticker\_price(_self_, _symbol: Optional\[str\] \= None_, _pair: Optional\[str\] \= None_)[](#binance.delivery.market.ticker_price "Permalink to this definition")
-
+### binance.delivery.market.ticker\_price(_self_, _symbol: Optional\[str\] \= None_, _pair: Optional\[str\] \= None_)
   
 
 **Latest price for a symbol or symbols**
@@ -1564,7 +1559,7 @@ Parameters
 *   **pair** – optional string; the trading pair
     
 
-**Notes**
+Notes
 
 *   Symbol and pair cannot be sent together
     
@@ -1572,10 +1567,10 @@ Parameters
     
 *   If either a pair or symbol is sent, tickers for all symbols of all pairs will be returned
     
-
+***
   
 
-binance.delivery.market.time(_self_)[](#binance.delivery.market.time "Permalink to this definition")
+### binance.delivery.market.time(_self_)
 
   
 
@@ -1591,9 +1586,9 @@ API doc
 
 [https://binance-docs.github.io/apidocs/delivery/en/#check-server-time](https://binance-docs.github.io/apidocs/delivery/en/#check-server-time)
 
-  
+***
 
-binance.delivery.market.top\_long\_short\_account\_ratio(_self_, _pair: str_, _period: str_, _\*\*kwargs_)[](#binance.delivery.market.top_long_short_account_ratio "Permalink to this definition")
+### binance.delivery.market.top\_long\_short\_account\_ratio(_self_, _pair: str_, _period: str_, _\*\*kwargs_)
 
   
 
@@ -1620,16 +1615,16 @@ Parameters
 *   **endTime** – optional int
     
 
-**Notes**
+Notes
 
 *   If startTime and endTime are not sent, the most recent data is returned.
     
 *   Only the data of the latest 30 days is available.
     
-
+***
   
 
-binance.delivery.market.top\_long\_short\_position\_ratio(_self_, _pair: str_, _period: str_, _\*\*kwargs_)[](#binance.delivery.market.top_long_short_position_ratio "Permalink to this definition")
+### binance.delivery.market.top\_long\_short\_position\_ratio(_self_, _pair: str_, _period: str_, _\*\*kwargs_)
 
   
 
@@ -1656,16 +1651,16 @@ Parameters
 *   **endTime** – optional int
     
 
-**Notes**
+Notes
 
 *   If startTime and endTime are not sent, the most recent data is returned.
     
 *   Only the data of the latest 30 days is available.
     
-
+***
   
 
-binance.delivery.market.trades(_self_, _symbol: str_, _\*\*kwargs_)[](#binance.delivery.market.trades "Permalink to this definition")
+### binance.delivery.market.trades(_self_, _symbol: str_, _\*\*kwargs_)
 
   
 
@@ -1685,7 +1680,7 @@ Parameters
     
 *   **limit** – optional int; limit the results. Default 500, max 1000.
     
-
+***
   
 
 Module contents[](#module-binance.delivery "Permalink to this headline")
